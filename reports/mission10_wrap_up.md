@@ -43,3 +43,7 @@ To make these findings actionable, I would ask for privacy-approved, time-stampe
 - **Current, governed data:** recent records, clear metric definitions, access controls, and privacy rules appropriate for customer-level analysis.
 
 These records would help test whether an intervention changes customer behavior and whether any added GMV becomes incremental company revenue or profit.
+
+## App deliverable and operating note
+
+The accompanying Streamlit dashboard brings together the project KPIs and clearly labels the limits of public data. Its “Ask Olist” panel replays the fixed 30-question Mission 9 benchmark; it does not generate new SQL or call an external LLM. The saved benchmark result is 17/30 overall (11/24 answerable questions, with all 6/6 intended abstentions correct), so this prototype is a demonstration and is not safe for operational decisions. The dashboard uses a small aggregate-only bundle; raw CSVs and credentials stay out of the repository. See `DEPLOYMENT.md` for local and Community Cloud instructions.

@@ -2,6 +2,12 @@
 
 A learning project for the Olist marketplace case. Start with the notebook in `notebooks/` and keep analysis explanations in your own words.
 
+## Mission 10 dashboard
+
+The Streamlit app presents the project's marketplace, delivery, customer, seller, and wrap-up findings. Its “Ask Olist” panel is a fixed benchmark replay: it matches a prompt against the 30 Mission 9 questions and shows the saved SQL/abstention and reference result. It does not generate SQL or call an LLM/API.
+
+To run locally, see [`DEPLOYMENT.md`](DEPLOYMENT.md). The app reads the aggregate bundle at `data/processed/mission10_dashboard.json`; raw CSVs and credentials are not committed.
+
 ## Open the first notebook
 
 1. Open this folder in VS Code.
