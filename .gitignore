@@ -9,4 +9,15 @@ wheels/
 # Virtual environments
 .venv
 data/raw/
+data/processed/
 .uv-cache/
+
+# Publish only the small, precomputed aggregate bundle used by the demo app.
+!data/processed/
+data/processed/*
+!data/processed/mission10_dashboard.json
+
+# Local API credentials
+.env
+.env.*
+!.env.example
