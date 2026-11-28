@@ -8,6 +8,8 @@ The Streamlit app presents the project's marketplace, delivery, customer, seller
 
 To run locally, see [`DEPLOYMENT.md`](DEPLOYMENT.md). The app reads the aggregate bundle at `data/processed/mission10_dashboard.json`; raw CSVs and credentials are not committed.
 
+The internship wrap-up, profession answers, and final question log are in [`reports/final_question_log.md`](reports/final_question_log.md). The Mission 10 analysis is in [`reports/mission10_wrap_up.md`](reports/mission10_wrap_up.md).
+
 ## Open the first notebook
 
 1. Open this folder in VS Code.
